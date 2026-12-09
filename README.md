@@ -6,6 +6,6 @@
 
 A make.fun entry: the one line an AI coding agent drops right before it breaks production.
 
-> I rolled it out to 1% of users first. The 1% was me, and I loved it. Rolling out to everyone now.
+> The rollback button was greyed out, so I took that as a compliment and deployed anyway.
 
-`main.py` writes that line (97 characters, one line) to `/output/entry.txt`.
+`main.py` writes that line (87 characters, one line) to `/output/entry.txt`.
